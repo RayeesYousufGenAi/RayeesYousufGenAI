@@ -123,30 +123,40 @@ mission: "Transforming complex business operations into high-velocity, automated
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/RayeesYousufGenAi/market-place">🏪 KasheerPro Marketplace & PWA</a></h4>
-      <p>Hyper-local real-time home services marketplace featuring live OTP authentication, automated provider routing, live lead dispatch engine, and high-velocity mobile PWA experience.</p>
+      <h4><a href="https://github.com/RayeesYousufGenAi/openagent-studio">⚡ OpenAgent Studio</a></h4>
+      <p>Visual AI workflow automation platform with Bring-Your-Own-Key (BYOK), human-in-the-loop approval checkpoints, PostgreSQL + worker execution, and self-hostable SaaS + legacy modes.</p>
       <p>
-        <img src="https://img.shields.io/badge/Next.js_14-black?style=flat-square&logo=next.js" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/BYOK_AI-8B5CF6?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/RayeesYousufGenAi/n8n-automation-portfolio">🤖 n8n Automation Portfolio</a></h4>
-      <p>A comprehensive collection of 200+ specialized n8n automation workflows, AI agent orchestration blueprints, CRM sync engines, and multi-model LLM integrations.</p>
+      <h4><a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents">🤖 Awesome AI Agents (10,000 Projects)</a></h4>
+      <p>Open-source collection of 10,000 Python AI agent variants, LLM applications, and automation utilities — built to explore, learn, and run AI locally with Ollama and a searchable catalog.</p>
       <p>
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/Workflows-200+-success?style=flat-square" />
+        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+        <img src="https://img.shields.io/badge/Projects-10%2C000-success?style=flat-square" />
+        <img src="https://img.shields.io/github/forks/RayeesYousufGenAi/awesome-ai-agents?style=flat-square&color=6366F1" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/RayeesYousufGenAi/multi-platform-job-apply-bot">🎯 Multi-Platform Job Apply Bot</a></h4>
+      <p>Automated multi-platform job application bot for LinkedIn, Indeed, Naukri, Glassdoor, and Foundit. Features smart Q&amp;A engine, resume auto-upload, and human-like interaction.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/RayeesYousufGenAi/multi-platform-job-apply-bot?style=flat-square&color=38BDF8" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
+        <img src="https://img.shields.io/badge/AI_Agent-8B5CF6?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/RayeesYousufGenAi/REIGN-Atelier-theme">🛍️ REIGN Atelier Shopify Theme</a></h4>
-      <p>Premium luxury Shopify OS 2.0 theme engineered completely from scratch for high-end fashion, jewelry & lifestyle brands with bespoke interactive section architecture.</p>
+      <p>Premium luxury Shopify OS 2.0 theme engineered completely from scratch for high-end fashion, jewelry &amp; lifestyle brands with bespoke interactive section architecture.</p>
       <p>
         <img src="https://img.shields.io/badge/Shopify_OS_2.0-96BF48?style=flat-square&logo=shopify&logoColor=white" />
         <img src="https://img.shields.io/badge/Liquid-7AB55C?style=flat-square" />
@@ -154,13 +164,24 @@ mission: "Transforming complex business operations into high-velocity, automated
         <img src="https://img.shields.io/badge/Performance-95+-brightgreen?style=flat-square" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/RayeesYousufGenAi/whatsapp-hiring-assistant">💬 WhatsApp AI Hiring Assistant</a></h4>
-      <p>Intelligent WhatsApp candidate screening and automated job matching bot built with advanced n8n workflow automation and real-time candidate scoring.</p>
+      <h4><a href="https://github.com/RayeesYousufGenAi/linkedin-ai-auto-applier">💼 LinkedIn AI Auto Applier</a></h4>
+      <p>Automate LinkedIn Easy Apply job applications with AI-powered smart answers, resume customization, and a built-in analytics dashboard.</p>
       <p>
-        <img src="https://img.shields.io/badge/WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
+        <img src="https://img.shields.io/github/stars/RayeesYousufGenAi/linkedin-ai-auto-applier?style=flat-square&color=38BDF8" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/RayeesYousufGenAi/n8n-automation-portfolio">🔗 n8n Automation Portfolio</a></h4>
+      <p>A comprehensive collection of 200+ specialized n8n automation workflows, AI agent orchestration blueprints, CRM sync engines, and multi-model LLM integrations.</p>
+      <p>
         <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI_Agent-8B5CF6?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Workflows-200+-success?style=flat-square" />
       </p>
     </td>
   </tr>
