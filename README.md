@@ -40,28 +40,13 @@
 <table width="100%">
   <tr>
     <td width="33.3%" valign="top">
-      <h3 align="center">🛍️ Shopify OS 2.0</h3>
-      <p align="center"><b>Custom Themes & Sections</b></p>
+      <h3 align="center">🤖 AI Agents &amp; Automation</h3>
+      <p align="center"><b>Autonomous Workflows &amp; n8n</b></p>
       <ul>
-        <li>75+ Handcrafted Modular Sections</li>
-        <li>Zero JS Bloat & 95+ PageSpeed</li>
-        <li>AJAX Cart Drawer & Upsell Engine</li>
-        <li>Multi-gateway checkout & APIs</li>
-      </ul>
-      <p align="center">
-        <a href="mailto:rayeesyousuf80@gmail.com?subject=Shopify%20Theme%20Inquiry">
-          <img src="https://img.shields.io/badge/Hire_For_Shopify-96BF48?style=for-the-badge&logo=shopify&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="33.3%" valign="top">
-      <h3 align="center">🤖 Generative AI</h3>
-      <p align="center"><b>Autonomous Agents & n8n</b></p>
-      <ul>
-        <li>Multi-Agent Systems & RAG Pipelines</li>
-        <li>n8n & WhatsApp Automation Bots</li>
-        <li>Custom LLM APIs & Vector Search</li>
-        <li>Business Process Automation</li>
+        <li>Multi-Agent Systems &amp; RAG Pipelines</li>
+        <li>Human-in-the-Loop Workflow Engines</li>
+        <li>BYOK &amp; Local Ollama AI Integrations</li>
+        <li>n8n, WhatsApp &amp; Lead Automation Bots</li>
       </ul>
       <p align="center">
         <a href="mailto:rayeesyousuf80@gmail.com?subject=AI%20Automation%20Inquiry">
@@ -70,13 +55,28 @@
       </p>
     </td>
     <td width="33.3%" valign="top">
-      <h3 align="center">⚡ Full-Stack Web</h3>
-      <p align="center"><b>High-Scale Platforms & PWA</b></p>
+      <h3 align="center">🛍️ Shopify OS 2.0</h3>
+      <p align="center"><b>Custom Themes &amp; Sections</b></p>
       <ul>
-        <li>Next.js 15, TypeScript & Tailwind</li>
-        <li>Three.js 3D Web Experiences</li>
-        <li>Real-Time Marketplaces (KasheerPro)</li>
-        <li>Supabase / PostgreSQL & Docker</li>
+        <li>75+ Handcrafted Modular Sections</li>
+        <li>Zero JS Bloat &amp; 95+ PageSpeed</li>
+        <li>AJAX Cart Drawer &amp; Upsell Engine</li>
+        <li>Luxury Storefronts (REIGN Atelier)</li>
+      </ul>
+      <p align="center">
+        <a href="mailto:rayeesyousuf80@gmail.com?subject=Shopify%20Theme%20Inquiry">
+          <img src="https://img.shields.io/badge/Hire_For_Shopify-96BF48?style=for-the-badge&logo=shopify&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3 align="center">⚡ Full-Stack &amp; SaaS</h3>
+      <p align="center"><b>Production Web &amp; Cloud Apps</b></p>
+      <ul>
+        <li>Next.js, React, TypeScript &amp; Tailwind</li>
+        <li>Node.js, Python &amp; FastAPI Backends</li>
+        <li>PostgreSQL, Supabase &amp; Docker</li>
+        <li>Playwright E2E &amp; GitHub CI/CD</li>
       </ul>
       <p align="center">
         <a href="mailto:rayeesyousuf80@gmail.com?subject=Full-Stack%20Development%20Inquiry">
