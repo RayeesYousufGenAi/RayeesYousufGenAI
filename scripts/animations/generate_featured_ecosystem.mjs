@@ -1,0 +1,41 @@
+// Offline, repeatable featured repository cards and responsive spotlight tiles.
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+const out=path.join(root,'assets/projects/featured');
+const data=JSON.parse(fs.readFileSync(path.join(out,'catalog.json'),'utf8'));
+const {icons:brands}=JSON.parse(fs.readFileSync(path.join(root,'assets/icons/tech-matrix/sources.json'),'utf8'));
+const {icons:glyphs}=JSON.parse(fs.readFileSync(path.join(out,'line-icons.json'),'utf8'));
+const e=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+const W=366,P=15;
+const measure=(s,n,b=false)=>[...s].reduce((v,c)=>v+('ilI.,:;!|\x27'.includes(c)?.28:'mwMW@%&'.includes(c)?.88:c===' '?.29:/[A-Z0-9]/.test(c)?.66:/[-–—/()]/.test(c)?.4:.54),0)*n*(b?1.06:1.01);
+function wrap(s,n,max,b=false){let line='',ls=[];for(const word of s.split(/\s+/)){if(line&&measure(line+' '+word,n,b)>max){ls.push(line);line=word;}else line+=(line?' ':'')+word;if(measure(line,n,b)>max)throw new Error('Overlong text '+line);}if(line)ls.push(line);return ls;}
+const tx=(s,x,y,n,c,b=400,extra='')=>'<text x="'+x+'" y="'+y+'" font-size="'+n+'" fill="'+c+'" font-weight="'+b+'" '+extra+'>'+e(s)+'</text>';
+function glyph(name,x,y,size,color){return '<svg x="'+x+'" y="'+y+'" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="'+color+'" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+glyphs[name].map(([t,a])=>'<'+t+' '+Object.entries(a).map(([k,v])=>k+'="'+e(v)+'"').join(' ')+'/>').join('')+'</svg>';}
+function brand(info,prefix,x,y,size){const m=info.svg.match(/<svg\b([^>]*)>([\s\S]*)<\/svg>\s*$/i);if(!m)throw Error('Invalid brand '+info.name);let a=m[1].replace(/\s(?:width|height|x|y|style|xmlns(?::\w+)?|version|role)\s*=\s*(?:"[^"]*"|'[^']*')/g,''),inner=m[2];if(/<(?:script|foreignObject|image)\b|\bon[a-z]+\s*=/i.test(inner)||/(?:href|src)\s*=\s*["'](?:https?:|\/\/|data:|javascript:)/i.test(inner))throw Error('Active/external SVG');for(const id of [...inner.matchAll(/\bid=(["'])([^"']+)\1/g)].map(m=>m[2])){const safe=id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),n=prefix+'-'+id;inner=inner.replace(new RegExp('(\\bid=["\x27])'+safe+'(["\x27])','g'),'$1'+n+'$2').replace(new RegExp('url\\(\\s*#'+safe+'\\s*\\)','g'),'url(#'+n+')').replace(new RegExp('(\\b(?:xlink:)?href=["\x27]#)'+safe+'(["\x27])','g'),'$1'+n+'$2');}
+a=a.replace(/currentColor/g,info.color||'#F8FAFC');inner=inner.replace(/currentColor/g,info.color||'#F8FAFC');if(info.color&&!/\bfill=/.test(a))a+=' fill="'+info.color+'"';return '<svg x="'+x+'" y="'+y+'" width="'+size+'" height="'+size+'" '+a.trim()+'>'+inner+'</svg>';}
+const svgStart=(w,h,title,desc)=>`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc"><title id="title">${e(title)}</title><desc id="desc">${e(desc)}</desc>`;
+const defs=(w,h,t)=>`<defs><linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142236"/><stop offset=".5" stop-color="#111923"/><stop offset="1" stop-color="#0C131E"/></linearGradient><radialGradient id="aura" cx="0" cy="0" r="1"><stop stop-color="${t}" stop-opacity=".15"/><stop offset="1" stop-color="${t}" stop-opacity="0"/></radialGradient><linearGradient id="edge"><stop stop-color="${t}" stop-opacity="0"/><stop offset=".5" stop-color="${t}"/><stop offset="1" stop-color="${t}" stop-opacity="0"/></linearGradient><clipPath id="clip"><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="14"/></clipPath><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="${t}" stroke-width=".5" opacity=".22"/></pattern></defs><style>.edge{animation:edgeMove 7s ease-in-out infinite}.flow{stroke-dasharray:3 6;animation:flowMove 2.6s linear infinite}@keyframes edgeMove{0%,100%{transform:translateX(-100px);opacity:0}20%,75%{opacity:.85}90%{transform:translateX(${w}px);opacity:0}}@keyframes flowMove{to{stroke-dashoffset:-18}}@media(prefers-reduced-motion:reduce){.edge,.flow{animation:none}.edge{opacity:0}}</style>`;
+const frame=(w,h,t)=>`<rect x="1" y="1" width="${w-2}" height="${h-2}" rx="14" fill="url(#surface)" stroke="#334357"/><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="14" fill="url(#aura)"/><g clip-path="url(#clip)"><path d="M12 2H${w-12}" stroke="url(#edge)" stroke-width="2"/><rect class="edge" width="80" height="2" y="1" fill="url(#edge)"/></g>`;
+function layout(p){
+ const title=wrap(p.name,16,W-72-P-4,true), catY=27+(title.length-1)*19+19, flowY=Math.max(77,catY+17), bodyY=flowY+108;
+ const body=wrap(p.description,12.5,W-2*P-4), end=bodyY+17*(body.length-1);
+ let x=P,y=end+13; const chips=[];
+ for(const c of p.chips){const cw=Math.ceil(measure(c.label,10.7,true)+(c.brand?31:18));if(x+cw>W-P){x=P;y+=25;}chips.push({...c,x,y,cw});x+=cw+6;}
+ return {title,catY,flowY,bodyY,body,chips,h:Math.max(260,y+21+38)};
+}
+function render(p,l,h){
+ const t=p.accent,fy=l.flowY,flowW=W-2*P,n=p.flow.length,slots=flowW/n;
+ const nodes=p.flow.map((o,i)=>{const x=P+slots*(i+.5),iconSize=22, label=wrap(o.label,10.2,slots-8,true); return `<g><rect x="${x-22}" y="${fy+13}" width="44" height="44" rx="11" fill="#132338" stroke="${t}" stroke-opacity=".65"/>${glyph(o.icon,x-iconSize/2,fy+24,iconSize,t)}${label.map((s,j)=>tx(s,x,fy+71+j*12,10.2,'#C4D4E8',600,'text-anchor="middle"')).join('')}</g>`;}).join('');
+ const connectors=p.flow.slice(0,-1).map((_,i)=>{let x=P+slots*(i+.5)+23,x2=P+slots*(i+1.5)-23,y=fy+35;return `<path d="M${x} ${y} H${x2}" stroke="${t}" stroke-opacity=".42" stroke-width="1.2"/><path class="flow" d="M${x} ${y} H${x2}" stroke="${t}" stroke-width="1.6"/><path d="M${x2-5} ${y-3}l4 3-4 3" fill="none" stroke="${t}" stroke-width="1.2"/>`;}).join('');
+ const chips=l.chips.map((c,i)=>{const info=c.brand&&brands[c.brand];if(c.brand&&!info)throw Error(c.brand);
+ return `<rect x="${c.x}" y="${c.y}" width="${c.cw}" height="21" rx="6" fill="#0D141F" stroke="#334154"/>${info?`<rect x="${c.x+5}" y="${c.y+3}" width="17" height="15" rx="3" fill="${info.light?'#E8EDF4':'#172436'}"/>${brand(info,'brand-'+i,c.x+6,c.y+4,14)}`:''}${tx(c.label,c.x+(info?26:9),c.y+14,10.7,'#D7E3F0',600)}`;}).join('');
+ return svgStart(W,h,p.name,p.description+' | '+p.chips.map(c=>c.label).join(', ')+' | Conceptual workflow: '+p.flow.map(x=>x.label).join(' → '))+defs(W,h,t)+frame(W,h,t)+`<rect x="15" y="13" width="43" height="43" rx="11" fill="${t}" fill-opacity=".13" stroke="${t}" stroke-opacity=".5"/>${glyph(p.icon,25.5,23.5,22,t)}${l.title.map((s,i)=>tx(s,70,27+i*19,16,'#EDF4FC',700)).join('')}${tx(p.category,70,l.catY,11,t,600)}
+<rect x="${P}" y="${fy}" width="${flowW}" height="92" rx="9" fill="#09131F" stroke="#26394E"/><rect x="${P+1}" y="${fy+1}" width="${flowW-2}" height="90" rx="8" fill="url(#grid)" opacity=".5"/>${connectors}${nodes}
+${l.body.map((s,i)=>tx(s,P,l.bodyY+i*17,12.5,'#C5D1DF')).join('')}
+${chips}<path d="M15 ${h-33}H351" stroke="#2D3D50"/><circle cx="19" cy="${h-20}" r="3" fill="#3FB950"/>${tx('GitHub repository',29,h-17,10.7,'#9AACBF')}${tx('View repository',249,h-17,11,'#79C0FF',700)}${glyph('arrow-up-right',339,h-27,12,'#79C0FF')}</svg>\n`;
+}
+for(let i=0;i<data.projects.length;i+=2){const projects=data.projects.slice(i,i+2),layouts=projects.map(layout),h=Math.max(...layouts.map(x=>x.h));projects.forEach((p,j)=>fs.writeFileSync(path.join(out,p.id+'.svg'),render(p,layouts[j],h)));}
+for(const [i,p] of data.spotlight.entries()){const w=178,h=112,t=p.accent;const title=wrap(p.name,12.8,w-24,true), catY=48+(title.length-1)*15;const s=svgStart(w,h,p.name,p.desc+' · '+p.stack)+defs(w,h,t)+frame(w,h,t)+`<rect x="12" y="10" width="28" height="28" rx="8" fill="${t}" fill-opacity=".13" stroke="${t}" stroke-opacity=".5"/>${glyph(p.icon,18,16,16,t)}${glyph('arrow-up-right',151,15,13,t)}${title.map((line,j)=>tx(line,12,48+j*15,12.8,'#EFF6FC',700)).join('')}${tx(p.desc,12,catY+18,10.2,'#B2BFCF')}${tx(p.stack,12,catY+35,10.2,t,600)}</svg>\n`;fs.writeFileSync(path.join(out,'spotlight-'+i+'.svg'),s);}
+console.log('Generated six flagship cards and four spotlight tiles.');
