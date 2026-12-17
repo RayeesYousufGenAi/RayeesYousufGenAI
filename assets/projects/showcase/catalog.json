@@ -1,0 +1,449 @@
+{
+  "groups": [
+    {
+      "heading": "AI Evaluation, Safety & Benchmarking Repositories",
+      "size": 10,
+      "visible": 6
+    },
+    {
+      "heading": "Additional AI Agents, Automation & Web Applications",
+      "size": 11,
+      "visible": 4
+    }
+  ],
+  "projects": [
+    {
+      "id": "ai-candidate-interview-scoring-platform",
+      "name": "Interview Scoring Platform",
+      "category": "AI Interview Evaluation",
+      "description": "Full-stack AI interview evaluation MVP with structured JSON rubric scoring (1–5), evidence verification, MongoDB persistence & Ollama/cloud LLM support",
+      "stack": "React, TypeScript, Express, MongoDB",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/ai-candidate-interview-scoring-platform",
+      "icon": "clipboard-check",
+      "accent": "#38bdf8",
+      "chips": [
+        {
+          "label": "React",
+          "brand": "React"
+        },
+        {
+          "label": "TypeScript",
+          "brand": "TypeScript"
+        },
+        {
+          "label": "Express",
+          "brand": "Express"
+        },
+        {
+          "label": "MongoDB",
+          "brand": "MongoDB"
+        }
+      ],
+      "originalRow": "| [Interview Scoring Platform](https://github.com/RayeesYousufGenAi/ai-candidate-interview-scoring-platform) | Full-stack AI interview evaluation MVP with structured JSON rubric scoring (`1–5`), evidence verification, MongoDB persistence & Ollama/cloud LLM support | React, TypeScript, Express, MongoDB |"
+    },
+    {
+      "id": "llm-evaluation-studio",
+      "name": "LLM Evaluation Studio",
+      "category": "Model Evaluation",
+      "description": "Structured LLM evaluation environment and rubric assessment toolkit",
+      "stack": "Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/llm-evaluation-studio",
+      "icon": "brain-circuit",
+      "accent": "#a78bfa",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [LLM Evaluation Studio](https://github.com/RayeesYousufGenAi/llm-evaluation-studio) | Structured LLM evaluation environment and rubric assessment toolkit | Python |"
+    },
+    {
+      "id": "rlhf-preference-lab",
+      "name": "RLHF Preference Lab",
+      "category": "Human Preference Ranking",
+      "description": "Preference ranking and RLHF comparison workflow suite",
+      "stack": "Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/rlhf-preference-lab",
+      "icon": "git-compare-arrows",
+      "accent": "#2dd4bf",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [RLHF Preference Lab](https://github.com/RayeesYousufGenAi/rlhf-preference-lab) | Preference ranking and RLHF comparison workflow suite | Python |"
+    },
+    {
+      "id": "hallucination-detection-engine",
+      "name": "Hallucination Detection Engine",
+      "category": "AI Safety & Groundedness",
+      "description": "Claim-level groundedness verifier and numeric fabrication detector for LLM outputs",
+      "stack": "Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/hallucination-detection-engine",
+      "icon": "shield-check",
+      "accent": "#fbbf24",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [Hallucination Detection Engine](https://github.com/RayeesYousufGenAi/hallucination-detection-engine) | Claim-level groundedness verifier and numeric fabrication detector for LLM outputs | Python |"
+    },
+    {
+      "id": "ai-response-ranking-platform",
+      "name": "AI Response Ranking Platform",
+      "category": "Response Comparison",
+      "description": "Node.js REST API and weighted rubric engine for multi-candidate AI response ranking",
+      "stack": "JavaScript, Node.js",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/ai-response-ranking-platform",
+      "icon": "list-ordered",
+      "accent": "#60a5fa",
+      "chips": [
+        {
+          "label": "JavaScript",
+          "brand": "JavaScript"
+        },
+        {
+          "label": "Node.js",
+          "brand": "Node.js"
+        }
+      ],
+      "originalRow": "| [AI Response Ranking Platform](https://github.com/RayeesYousufGenAi/ai-response-ranking-platform) | Node.js REST API and weighted rubric engine for multi-candidate AI response ranking | JavaScript, Node.js |"
+    },
+    {
+      "id": "prompt-engineering-benchmark",
+      "name": "Prompt Engineering Benchmark",
+      "category": "Prompt Testing",
+      "description": "Prompt A/B regression testing framework comparing template versions against structured assertions",
+      "stack": "Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/prompt-engineering-benchmark",
+      "icon": "terminal",
+      "accent": "#f472b6",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [Prompt Engineering Benchmark](https://github.com/RayeesYousufGenAi/prompt-engineering-benchmark) | Prompt A/B regression testing framework comparing template versions against structured assertions | Python |"
+    },
+    {
+      "id": "ai-code-review-benchmark",
+      "name": "AI Code Review Benchmark",
+      "category": "Code Review Evaluation",
+      "description": "Automated benchmark suite evaluating AI code-review accuracy",
+      "stack": "Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/ai-code-review-benchmark",
+      "icon": "code-xml",
+      "accent": "#60a5fa",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [AI Code Review Benchmark](https://github.com/RayeesYousufGenAi/ai-code-review-benchmark) | Automated benchmark suite evaluating AI code-review accuracy | Python |"
+    },
+    {
+      "id": "python-coding-evaluation-suite",
+      "name": "Python Coding Evaluation Suite",
+      "category": "Coding Evaluation",
+      "description": "Coding evaluation harness for LLM-generated Python solutions",
+      "stack": "Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/python-coding-evaluation-suite",
+      "icon": "file-code",
+      "accent": "#a78bfa",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [Python Coding Evaluation Suite](https://github.com/RayeesYousufGenAi/python-coding-evaluation-suite) | Coding evaluation harness for LLM-generated Python solutions | Python |"
+    },
+    {
+      "id": "llm-reasoning-evaluator",
+      "name": "LLM Reasoning Evaluator",
+      "category": "Reasoning Verification",
+      "description": "Step-by-step Chain-of-Thought arithmetic and final-answer verifier for LLM reasoning traces",
+      "stack": "Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/llm-reasoning-evaluator",
+      "icon": "workflow",
+      "accent": "#2dd4bf",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [LLM Reasoning Evaluator](https://github.com/RayeesYousufGenAi/llm-reasoning-evaluator) | Step-by-step Chain-of-Thought arithmetic and final-answer verifier for LLM reasoning traces | Python |"
+    },
+    {
+      "id": "computer-use-agent-benchmark",
+      "name": "Computer-Use Agent Benchmark",
+      "category": "Agent Safety Evaluation",
+      "description": "Evaluation tasks and safety gates for computer-use AI agents",
+      "stack": "Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/computer-use-agent-benchmark",
+      "icon": "monitor-check",
+      "accent": "#fbbf24",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [Computer-Use Agent Benchmark](https://github.com/RayeesYousufGenAi/computer-use-agent-benchmark) | Evaluation tasks and safety gates for computer-use AI agents | Python |"
+    },
+    {
+      "id": "os-vision-agent",
+      "name": "OS Vision Agent",
+      "category": "Computer-Use AI",
+      "description": "Vision-based desktop automation using Vision-LLMs, OpenCV, PyAutoGUI & OpenAI",
+      "stack": "Public · Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/os-vision-agent",
+      "icon": "eye",
+      "accent": "#38bdf8",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [OS Vision Agent](https://github.com/RayeesYousufGenAi/os-vision-agent) | Vision-based desktop automation using Vision-LLMs, OpenCV, PyAutoGUI & OpenAI | Public · Python |"
+    },
+    {
+      "id": "prompts-chat-pro",
+      "name": "Prompts Chat Pro",
+      "category": "Prompt Discovery",
+      "description": "Curated and executable prompt discovery app built with React, Vite & PapaParse",
+      "stack": "Public · React, Vite, CSS",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/prompts-chat-pro",
+      "icon": "messages-square",
+      "accent": "#a78bfa",
+      "chips": [
+        {
+          "label": "React",
+          "brand": "React"
+        },
+        {
+          "label": "Vite",
+          "brand": "Vite"
+        },
+        {
+          "label": "CSS",
+          "brand": "CSS3"
+        }
+      ],
+      "originalRow": "| [Prompts Chat Pro](https://github.com/RayeesYousufGenAi/prompts-chat-pro) | Curated and executable prompt discovery app built with React, Vite & PapaParse | Public · React, Vite, CSS |"
+    },
+    {
+      "id": "digital-twin-pro",
+      "name": "Digital Twin Pro",
+      "category": "AI Persona",
+      "description": "AI persona application built with Streamlit, OpenAI & LangChain",
+      "stack": "Public · Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/digital-twin-pro",
+      "icon": "fingerprint",
+      "accent": "#2dd4bf",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [Digital Twin Pro](https://github.com/RayeesYousufGenAi/digital-twin-pro) | AI persona application built with Streamlit, OpenAI & LangChain | Public · Python |"
+    },
+    {
+      "id": "ai-sidehustle-stack",
+      "name": "AI Sidehustle Stack",
+      "category": "Business Automation",
+      "description": "AI business-launching toolkit from trend hunting to landing pages",
+      "stack": "Public · Python",
+      "status": "Public repository",
+      "url": "https://github.com/RayeesYousufGenAi/ai-sidehustle-stack",
+      "icon": "rocket",
+      "accent": "#60a5fa",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        }
+      ],
+      "originalRow": "| [AI Sidehustle Stack](https://github.com/RayeesYousufGenAi/ai-sidehustle-stack) | AI business-launching toolkit from trend hunting to landing pages | Public · Python |"
+    },
+    {
+      "id": "catalyst-hiring-solutions",
+      "name": "Catalyst Hiring Solutions",
+      "category": "Recruitment Platform",
+      "description": "Recruitment platform built with Next.js, React, TypeScript, Supabase, Resend & Vercel Analytics",
+      "stack": "Public Site (`catalysthiringsolutions.in`)",
+      "status": "Public site",
+      "url": "https://catalysthiringsolutions.in",
+      "icon": "users-round",
+      "accent": "#2dd4bf",
+      "chips": [
+        {
+          "label": "Next.js",
+          "brand": "Next.js"
+        },
+        {
+          "label": "TypeScript",
+          "brand": "TypeScript"
+        },
+        {
+          "label": "Supabase",
+          "brand": "Supabase"
+        }
+      ],
+      "originalRow": "| [Catalyst Hiring Solutions](https://catalysthiringsolutions.in) | Recruitment platform built with Next.js, React, TypeScript, Supabase, Resend & Vercel Analytics | Public Site (`catalysthiringsolutions.in`) |"
+    },
+    {
+      "id": "nexevai-showcase",
+      "name": "NexevAI Showcase",
+      "category": "SaaS Showcase",
+      "description": "Showcase for NexevAI SaaS (React, Express.js, Node.js, MongoDB, Mongoose, JWT, bcrypt, Playwright)",
+      "stack": "Public Showcase",
+      "status": "Public showcase",
+      "url": "https://github.com/RayeesYousufGenAi/nexevAI-showcase",
+      "icon": "layers",
+      "accent": "#a78bfa",
+      "chips": [
+        {
+          "label": "React",
+          "brand": "React"
+        },
+        {
+          "label": "Node.js",
+          "brand": "Node.js"
+        },
+        {
+          "label": "MongoDB",
+          "brand": "MongoDB"
+        }
+      ],
+      "originalRow": "| [NexevAI Showcase](https://github.com/RayeesYousufGenAi/nexevAI-showcase) | Showcase for NexevAI SaaS (React, Express.js, Node.js, MongoDB, Mongoose, JWT, bcrypt, Playwright) | Public Showcase |"
+    },
+    {
+      "id": "awesome-llm-apps",
+      "name": "Awesome LLM Apps",
+      "category": "RAG & Memory",
+      "description": "RAG & conversational memory apps using Python, Streamlit, LangChain, OpenAI embeddings & ChromaDB",
+      "stack": "CV Project",
+      "status": "CV project",
+      "url": null,
+      "icon": "database",
+      "accent": "#38bdf8",
+      "chips": [
+        {
+          "label": "Python",
+          "brand": "Python"
+        },
+        {
+          "label": "LangChain",
+          "brand": "LangChain"
+        }
+      ],
+      "originalRow": "| **Awesome LLM Apps** | RAG & conversational memory apps using Python, Streamlit, LangChain, OpenAI embeddings & ChromaDB | CV Project |"
+    },
+    {
+      "id": "roastmycode",
+      "name": "RoastMyCode",
+      "category": "AI Developer Tools",
+      "description": "AI code review & developer tools configured with Next.js, Supabase, Gemini, OpenAI & Anthropic SDKs",
+      "stack": "Private Repo",
+      "status": "Private repository",
+      "url": null,
+      "icon": "code-xml",
+      "accent": "#f472b6",
+      "chips": [
+        {
+          "label": "Next.js",
+          "brand": "Next.js"
+        },
+        {
+          "label": "Supabase",
+          "brand": "Supabase"
+        }
+      ],
+      "originalRow": "| **RoastMyCode** | AI code review & developer tools configured with Next.js, Supabase, Gemini, OpenAI & Anthropic SDKs | Private Repo |"
+    },
+    {
+      "id": "whatsapp-hiring-assistant",
+      "name": "WhatsApp Hiring Assistant",
+      "category": "Recruitment Automation",
+      "description": "Rule-based candidate screening and job matching workflow using n8n and Google Sheets",
+      "stack": "Automation Workflow",
+      "status": "Automation workflow",
+      "url": null,
+      "icon": "message-circle",
+      "accent": "#2dd4bf",
+      "chips": [
+        {
+          "label": "n8n",
+          "brand": "n8n"
+        },
+        {
+          "label": "Google Sheets",
+          "brand": "Google Sheets"
+        }
+      ],
+      "originalRow": "| **WhatsApp Hiring Assistant** | Rule-based candidate screening and job matching workflow using n8n and Google Sheets | Automation Workflow |"
+    },
+    {
+      "id": "business-automation-suite",
+      "name": "Business Automation Suite",
+      "category": "Operations Automation",
+      "description": "client-onboarding-automation, sla-monitoring-system, project-status-reports, ticket-routing-automation, ecommerce-fulfillment-automation",
+      "stack": "Automation Portfolio",
+      "status": "Automation portfolio",
+      "url": null,
+      "icon": "workflow",
+      "accent": "#60a5fa",
+      "chips": [],
+      "originalRow": "| **Business Automation Suite** | `client-onboarding-automation`, `sla-monitoring-system`, `project-status-reports`, `ticket-routing-automation`, `ecommerce-fulfillment-automation` | Automation Portfolio |"
+    },
+    {
+      "id": "goautowash-home-services-marketplace-blogs-nex",
+      "name": "GoAutoWash / Home Services Marketplace / Blogs Nex",
+      "category": "Full-Stack Applications",
+      "description": "Full-stack apps using Next.js, TypeScript, Prisma/Mongoose, PostgreSQL/MongoDB, Razorpay, Zod & Leaflet",
+      "stack": "Private Repos",
+      "status": "Private repositories",
+      "url": null,
+      "icon": "globe",
+      "accent": "#fbbf24",
+      "chips": [
+        {
+          "label": "Next.js",
+          "brand": "Next.js"
+        },
+        {
+          "label": "TypeScript",
+          "brand": "TypeScript"
+        },
+        {
+          "label": "PostgreSQL",
+          "brand": "PostgreSQL"
+        }
+      ],
+      "originalRow": "| **GoAutoWash / Home Services Marketplace / Blogs Nex** | Full-stack apps using Next.js, TypeScript, Prisma/Mongoose, PostgreSQL/MongoDB, Razorpay, Zod & Leaflet | Private Repos |"
+    }
+  ]
+}

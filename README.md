@@ -280,6 +280,45 @@ mission: "Transforming complex business operations into high-velocity, automated
 </table>
 
 #### 🧪 AI Evaluation, Safety & Benchmarking Repositories
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/ai-candidate-interview-scoring-platform"><img src="./assets/projects/showcase/ai-candidate-interview-scoring-platform.svg" width="366" alt="Interview Scoring Platform — Full-stack AI interview evaluation MVP with structured JSON rubric scoring (1–5), evidence verification, MongoDB persistence &amp; Ollama/cloud LLM support | React, TypeScript, Express, MongoDB | Public repository" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/llm-evaluation-studio"><img src="./assets/projects/showcase/llm-evaluation-studio.svg" width="366" alt="LLM Evaluation Studio — Structured LLM evaluation environment and rubric assessment toolkit | Python | Public repository" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/rlhf-preference-lab"><img src="./assets/projects/showcase/rlhf-preference-lab.svg" width="366" alt="RLHF Preference Lab — Preference ranking and RLHF comparison workflow suite | Python | Public repository" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/hallucination-detection-engine"><img src="./assets/projects/showcase/hallucination-detection-engine.svg" width="366" alt="Hallucination Detection Engine — Claim-level groundedness verifier and numeric fabrication detector for LLM outputs | Python | Public repository" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/ai-response-ranking-platform"><img src="./assets/projects/showcase/ai-response-ranking-platform.svg" width="366" alt="AI Response Ranking Platform — Node.js REST API and weighted rubric engine for multi-candidate AI response ranking | JavaScript, Node.js | Public repository" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/prompt-engineering-benchmark"><img src="./assets/projects/showcase/prompt-engineering-benchmark.svg" width="366" alt="Prompt Engineering Benchmark — Prompt A/B regression testing framework comparing template versions against structured assertions | Python | Public repository" /></a>
+</p>
+
+<details>
+<summary><b>View 4 more benchmark projects</b></summary>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/ai-code-review-benchmark"><img src="./assets/projects/showcase/ai-code-review-benchmark.svg" width="366" alt="AI Code Review Benchmark — Automated benchmark suite evaluating AI code-review accuracy | Python | Public repository" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/python-coding-evaluation-suite"><img src="./assets/projects/showcase/python-coding-evaluation-suite.svg" width="366" alt="Python Coding Evaluation Suite — Coding evaluation harness for LLM-generated Python solutions | Python | Public repository" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/llm-reasoning-evaluator"><img src="./assets/projects/showcase/llm-reasoning-evaluator.svg" width="366" alt="LLM Reasoning Evaluator — Step-by-step Chain-of-Thought arithmetic and final-answer verifier for LLM reasoning traces | Python | Public repository" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/computer-use-agent-benchmark"><img src="./assets/projects/showcase/computer-use-agent-benchmark.svg" width="366" alt="Computer-Use Agent Benchmark — Evaluation tasks and safety gates for computer-use AI agents | Python | Public repository" /></a>
+</p>
+
+</details>
+
+<details>
+<summary>Full project descriptions &amp; technology stack (text version)</summary>
+
 | Project | Description | Stack |
 |---|---|---|
 | [Interview Scoring Platform](https://github.com/RayeesYousufGenAi/ai-candidate-interview-scoring-platform) | Full-stack AI interview evaluation MVP with structured JSON rubric scoring (`1–5`), evidence verification, MongoDB persistence & Ollama/cloud LLM support | React, TypeScript, Express, MongoDB |
@@ -293,7 +332,52 @@ mission: "Transforming complex business operations into high-velocity, automated
 | [LLM Reasoning Evaluator](https://github.com/RayeesYousufGenAi/llm-reasoning-evaluator) | Step-by-step Chain-of-Thought arithmetic and final-answer verifier for LLM reasoning traces | Python |
 | [Computer-Use Agent Benchmark](https://github.com/RayeesYousufGenAi/computer-use-agent-benchmark) | Evaluation tasks and safety gates for computer-use AI agents | Python |
 
+</details>
+
 #### 🤖 Additional AI Agents, Automation & Web Applications
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/os-vision-agent"><img src="./assets/projects/showcase/os-vision-agent.svg" width="366" alt="OS Vision Agent — Vision-based desktop automation using Vision-LLMs, OpenCV, PyAutoGUI &amp; OpenAI | Public · Python | Public repository" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/prompts-chat-pro"><img src="./assets/projects/showcase/prompts-chat-pro.svg" width="366" alt="Prompts Chat Pro — Curated and executable prompt discovery app built with React, Vite &amp; PapaParse | Public · React, Vite, CSS | Public repository" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/digital-twin-pro"><img src="./assets/projects/showcase/digital-twin-pro.svg" width="366" alt="Digital Twin Pro — AI persona application built with Streamlit, OpenAI &amp; LangChain | Public · Python | Public repository" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/ai-sidehustle-stack"><img src="./assets/projects/showcase/ai-sidehustle-stack.svg" width="366" alt="AI Sidehustle Stack — AI business-launching toolkit from trend hunting to landing pages | Public · Python | Public repository" /></a>
+</p>
+
+<details>
+<summary><b>View 7 more applications &amp; automation projects</b></summary>
+
+<p align="center">
+  <a href="https://catalysthiringsolutions.in"><img src="./assets/projects/showcase/catalyst-hiring-solutions.svg" width="366" alt="Catalyst Hiring Solutions — Recruitment platform built with Next.js, React, TypeScript, Supabase, Resend &amp; Vercel Analytics | Public Site (`catalysthiringsolutions.in`) | Public site" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/nexevAI-showcase"><img src="./assets/projects/showcase/nexevai-showcase.svg" width="366" alt="NexevAI Showcase — Showcase for NexevAI SaaS (React, Express.js, Node.js, MongoDB, Mongoose, JWT, bcrypt, Playwright) | Public Showcase | Public showcase" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/projects/showcase/awesome-llm-apps.svg" width="366" alt="Awesome LLM Apps — RAG &amp; conversational memory apps using Python, Streamlit, LangChain, OpenAI embeddings &amp; ChromaDB | CV Project | CV project" />
+  &nbsp;
+  <img src="./assets/projects/showcase/roastmycode.svg" width="366" alt="RoastMyCode — AI code review &amp; developer tools configured with Next.js, Supabase, Gemini, OpenAI &amp; Anthropic SDKs | Private Repo | Private repository" />
+</p>
+
+<p align="center">
+  <img src="./assets/projects/showcase/whatsapp-hiring-assistant.svg" width="366" alt="WhatsApp Hiring Assistant — Rule-based candidate screening and job matching workflow using n8n and Google Sheets | Automation Workflow | Automation workflow" />
+  &nbsp;
+  <img src="./assets/projects/showcase/business-automation-suite.svg" width="366" alt="Business Automation Suite — client-onboarding-automation, sla-monitoring-system, project-status-reports, ticket-routing-automation, ecommerce-fulfillment-automation | Automation Portfolio | Automation portfolio" />
+</p>
+
+<p align="center">
+  <img src="./assets/projects/showcase/goautowash-home-services-marketplace-blogs-nex.svg" width="366" alt="GoAutoWash / Home Services Marketplace / Blogs Nex — Full-stack apps using Next.js, TypeScript, Prisma/Mongoose, PostgreSQL/MongoDB, Razorpay, Zod &amp; Leaflet | Private Repos | Private repositories" />
+</p>
+
+</details>
+
+<details>
+<summary>Full project descriptions &amp; technology stack (text version)</summary>
+
 | Project | Description | Access / Stack |
 |---|---|---|
 | [OS Vision Agent](https://github.com/RayeesYousufGenAi/os-vision-agent) | Vision-based desktop automation using Vision-LLMs, OpenCV, PyAutoGUI & OpenAI | Public · Python |
@@ -307,6 +391,8 @@ mission: "Transforming complex business operations into high-velocity, automated
 | **WhatsApp Hiring Assistant** | Rule-based candidate screening and job matching workflow using n8n and Google Sheets | Automation Workflow |
 | **Business Automation Suite** | `client-onboarding-automation`, `sla-monitoring-system`, `project-status-reports`, `ticket-routing-automation`, `ecommerce-fulfillment-automation` | Automation Portfolio |
 | **GoAutoWash / Home Services Marketplace / Blogs Nex** | Full-stack apps using Next.js, TypeScript, Prisma/Mongoose, PostgreSQL/MongoDB, Razorpay, Zod & Leaflet | Private Repos |
+
+</details>
 
 <br/>
 
