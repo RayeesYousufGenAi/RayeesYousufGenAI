@@ -2,7 +2,7 @@
 
   <!-- ================= TOP HEADER BANNER ================= -->
   <a href="https://github.com/RayeesYousufGenAi">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:091E3A,25:102A45,50:2B5876,75:4E4376,100:0D1117&height=260&section=header&text=RAYEES%20YOUSUF&fontSize=68&fontAlignY=38&animation=fadeIn&desc=Generative%20AI%20%26%20LLM%20Evaluation%20%7C%20Agentic%20AI%20%7C%20Software%20Engineering%20%7C%20Shopify%20Architecture%20%7C%20Business%20Operations&descFontSize=15&descAlignY=64&fontColor=FFFFFF&descColor=38BDF8" width="100%" alt="Rayees Yousuf Banner" />
+    <img src="./assets/artwork/hero-banner.svg" width="100%" alt="Rayees Yousuf Futuristic AI Engineering Banner" />
   </a>
 
   <!-- ================= DYNAMIC ROTATING TYPING SUBTITLE ================= -->
@@ -105,6 +105,22 @@
 
 ---
 
+<div align="center">
+  <img src="./assets/animations/neon-divider.svg" width="100%" alt="Neon Section Divider" />
+  <br/>
+  <table width="100%">
+    <tr>
+      <td width="72%" valign="middle">
+        <img src="./assets/animations/terminal-intro.svg" width="100%" alt="Animated Terminal Introduction" />
+      </td>
+      <td width="28%" valign="middle">
+        <img src="./assets/animations/ai-mascot.svg" width="100%" alt="Custom AI Robot Mascot" />
+      </td>
+    </tr>
+  </table>
+  <img src="./assets/animations/matrix-rain.svg" width="100%" alt="Subtle Matrix Digital Rain" />
+</div>
+
 ### ⚡ `// ABOUT ME & SUMMARY`
 
 Technology and operations professional with **5+ years of experience** across **SaaS delivery**, **data migration & validation**, **ecommerce & Shopify development**, and **technical support**. Skilled in **Generative AI & LLM evaluation**, **prompt engineering**, **human feedback & AI safety**, **independent coding**, and **AI-assisted full-stack development**—combining software and automation engineering with cross-functional collaboration, project coordination, quality assurance, and remote delivery.
@@ -137,7 +153,25 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 ---
 
+<div align="center">
+  <img src="./assets/animations/neon-divider.svg" width="100%" alt="Neon Section Divider" />
+</div>
+
 ### 🧠 `// AI & LLM EVALUATION EXPERTISE`
+
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="64%" valign="middle">
+        <img src="./assets/animations/neural-network.svg" width="100%" alt="Animated AI Neural Network" />
+      </td>
+      <td width="36%" valign="middle">
+        <img src="./assets/animations/digital-globe.svg" width="100%" alt="Rotating 3D Digital Globe" />
+      </td>
+    </tr>
+  </table>
+  <img src="./assets/animations/multi-agent-arch.svg" width="100%" alt="Animated Multi-Agent AI Architecture" />
+</div>
 
 <table width="100%">
   <tr>
@@ -198,7 +232,15 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 ---
 
+<div align="center">
+  <img src="./assets/animations/neon-divider.svg" width="100%" alt="Neon Section Divider" />
+</div>
+
 ### 🚀 `// FEATURED REPOSITORIES & ECOSYSTEMS`
+
+<div align="center">
+  <img src="./assets/animations/featured-showcase.svg" width="100%" alt="Animated Featured Projects Showcase" />
+</div>
 
 <table width="100%">
   <tr>
@@ -300,7 +342,24 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 ---
 
+<div align="center">
+  <img src="./assets/animations/neon-divider.svg" width="100%" alt="Neon Section Divider" />
+</div>
+
 ### 🛠️ `// TECH MATRIX & ARSENAL`
+
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="50%" valign="middle">
+        <img src="./assets/animations/tech-orbit.svg" width="100%" alt="Technology Stack Orbit" />
+      </td>
+      <td width="50%" valign="middle">
+        <img src="./assets/animations/expertise-radar.svg" width="100%" alt="Animated Expertise Radar" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 <div align="center">
 
@@ -403,7 +462,15 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 ---
 
+<div align="center">
+  <img src="./assets/animations/neon-divider.svg" width="100%" alt="Neon Section Divider" />
+</div>
+
 ### 🎓 `// CERTIFICATIONS & PROFESSIONAL LEARNING`
+
+<div align="center">
+  <img src="./assets/animations/certifications-showcase.svg" width="100%" alt="Animated Certifications Showcase" />
+</div>
 
 > *Note: Course completion certificates and job simulations below represent verified professional learning, not formal employment or professional licensure.*
 
@@ -532,6 +599,6 @@ mission: "Transforming complex business operations into high-velocity, automated
   <br/><br/>
 
   <!-- FOOTER WAVE -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:091E3A,25:102A45,50:2B5876,75:4E4376,100:0D1117&height=120&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/artwork/footer-wave.svg" width="100%" alt="Footer Neon Wave" />
 
 </div>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-label="Rayees Yousuf AI Engineering Header">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091E3A"/>
+      <stop offset="45%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    .pulse { animation: pulseAnim 2.6s ease-in-out infinite; }
+    .float { animation: floatAnim 4s ease-in-out infinite; }
+    .spin-slow { animation: spinSlow 24s linear infinite; transform-origin: center; }
+    .spin-rev { animation: spinRev 18s linear infinite; transform-origin: center; }
+    .dash-flow { stroke-dasharray: 8 6; animation: dashFlow 2.2s linear infinite; }
+    .blink { animation: blinkAnim 1.1s steps(2, start) infinite; }
+    @keyframes pulseAnim { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes floatAnim { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes dashFlow { to { stroke-dashoffset: -28; } }
+    @keyframes blinkAnim { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+
+  <rect width="1200" height="280" rx="14" fill="url(#bgGrad)"/>
+  <!-- Holographic circuitry grid -->
+  <g stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1">
+    <path d="M0 60 H1200 M0 140 H1200 M0 220 H1200"/>
+    <path d="M180 0 V280 M420 0 V280 M780 0 V280 M1020 0 V280"/>
+  </g>
+  <!-- Left & right neural circuits -->
+  <g fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.6">
+    <path class="dash-flow" d="M40 80 L130 80 L170 120 L250 120"/>
+    <path class="dash-flow" d="M50 200 L140 200 L190 155 L250 155"/>
+    <path class="dash-flow" d="M1160 80 L1070 80 L1030 120 L950 120"/>
+    <path class="dash-flow" d="M1150 200 L1060 200 L1010 155 L950 155"/>
+  </g>
+  <g fill="#38BDF8" filter="url(#glow)">
+    <circle class="pulse" cx="40" cy="80" r="4"/>
+    <circle class="pulse" cx="250" cy="120" r="4"/>
+    <circle class="pulse" cx="50" cy="200" r="4"/>
+    <circle class="pulse" cx="250" cy="155" r="4"/>
+    <circle class="pulse" cx="1160" cy="80" r="4" fill="#8B5CF6"/>
+    <circle class="pulse" cx="950" cy="120" r="4" fill="#8B5CF6"/>
+    <circle class="pulse" cx="1150" cy="200" r="4" fill="#8B5CF6"/>
+    <circle class="pulse" cx="950" cy="155" r="4" fill="#8B5CF6"/>
+  </g>
+  <!-- Animated particles -->
+  <circle cx="310" cy="52" r="2.5" fill="#38BDF8" opacity="0.7">
+    <animate attributeName="cy" values="52;38;52" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="890" cy="225" r="2.5" fill="#8B5CF6" opacity="0.7">
+    <animate attributeName="cy" values="225;210;225" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Center glowing typography -->
+  <text x="600" y="122" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="6" filter="url(#glow)">RAYEES YOUSUF</text>
+  <rect x="260" y="142" width="680" height="2" fill="url(#neonLine)"/>
+  <text x="600" y="176" text-anchor="middle" fill="#38BDF8" font-family="Fira Code, monospace" font-size="16" font-weight="600">Generative AI &amp; LLM Evaluation | Agentic AI | Software Engineering</text>
+  <text x="600" y="204" text-anchor="middle" fill="#C4B5FD" font-family="Fira Code, monospace" font-size="15">Shopify OS 2.0 Architecture | Business Operations | 5+ Years Experience</text>
+  <rect x="1" y="1" width="1198" height="278" rx="13" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>

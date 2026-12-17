@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 210" width="100%" role="img" aria-label="Animated Multi-Agent AI Architecture">
+  
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+    .pulse { animation: pulseAnim 2.6s ease-in-out infinite; }
+    .float { animation: floatAnim 4s ease-in-out infinite; }
+    .spin-slow { animation: spinSlow 24s linear infinite; transform-origin: center; }
+    .spin-rev { animation: spinRev 18s linear infinite; transform-origin: center; }
+    .dash-flow { stroke-dasharray: 8 6; animation: dashFlow 2.2s linear infinite; }
+    .blink { animation: blinkAnim 1.1s steps(2, start) infinite; }
+    @keyframes pulseAnim { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes floatAnim { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes dashFlow { to { stroke-dashoffset: -28; } }
+    @keyframes blinkAnim { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+
+  <rect width="820" height="210" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="24" y="28" fill="#38BDF8" font-family="Fira Code, monospace" font-size="13" font-weight="700">MULTI-AGENT AI ORCHESTRATION &amp; HUMAN-IN-THE-LOOP</text>
+  <!-- Connectors -->
+  <path d="M170 108 H250 M410 72 H490 M410 144 H490 M640 108 H710" fill="none" stroke="#38BDF8" stroke-width="2" class="dash-flow"/>
+  <path d="M250 108 L290 72 M250 108 L290 144 M450 72 L490 108 M450 144 L490 108" fill="none" stroke="#8B5CF6" stroke-width="1.8" class="dash-flow"/>
+  <!-- Nodes -->
+  <rect x="30" y="78" width="140" height="60" rx="10" fill="#161B22" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="100" y="105" text-anchor="middle" fill="#FFFFFF" font-family="Fira Code, monospace" font-size="12" font-weight="700">Orchestrator</text>
+  <text x="100" y="123" text-anchor="middle" fill="#38BDF8" font-family="Fira Code, monospace" font-size="10">Task Routing</text>
+
+  <rect x="290" y="45" width="160" height="52" rx="10" fill="#161B22" stroke="#8B5CF6" stroke-width="1.8"/>
+  <text x="370" y="69" text-anchor="middle" fill="#FFFFFF" font-family="Fira Code, monospace" font-size="12" font-weight="700">Planner Agent</text>
+  <text x="370" y="85" text-anchor="middle" fill="#C4B5FD" font-family="Fira Code, monospace" font-size="10">RAG &amp; Tooling</text>
+
+  <rect x="290" y="118" width="160" height="52" rx="10" fill="#161B22" stroke="#8B5CF6" stroke-width="1.8"/>
+  <text x="370" y="142" text-anchor="middle" fill="#FFFFFF" font-family="Fira Code, monospace" font-size="12" font-weight="700">Executor Agent</text>
+  <text x="370" y="158" text-anchor="middle" fill="#C4B5FD" font-family="Fira Code, monospace" font-size="10">Code &amp; Workflows</text>
+
+  <rect x="490" y="78" width="150" height="60" rx="10" fill="#161B22" stroke="#F43F5E" stroke-width="1.8"/>
+  <text x="565" y="105" text-anchor="middle" fill="#FFFFFF" font-family="Fira Code, monospace" font-size="12" font-weight="700">Evaluator</text>
+  <text x="565" y="123" text-anchor="middle" fill="#FDA4AF" font-family="Fira Code, monospace" font-size="10">Rubric &amp; Safety</text>
+
+  <rect x="680" y="78" width="115" height="60" rx="10" fill="#064E3B" stroke="#34D399" stroke-width="1.8"/>
+  <text x="737" y="105" text-anchor="middle" fill="#FFFFFF" font-family="Fira Code, monospace" font-size="11" font-weight="700">Human</text>
+  <text x="737" y="123" text-anchor="middle" fill="#6EE7B7" font-family="Fira Code, monospace" font-size="10">Review</text>
+
+  <circle r="4" fill="#38BDF8">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M170 108 L290 72 L450 72 L490 108 L680 108"/>
+  </circle>
+</svg>
