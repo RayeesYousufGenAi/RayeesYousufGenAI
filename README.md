@@ -208,6 +208,51 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 ### 🚀 `// FEATURED REPOSITORIES & ECOSYSTEMS`
 
+<h4 align="center">Verified GitHub Repository Spotlight</h4>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/openagent-studio"><img src="./assets/projects/featured/spotlight-0.svg" width="178" alt="OpenAgent Studio — BYOK AI Workflows | Node.js • Postgres" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/ai-candidate-interview-scoring-platform"><img src="./assets/projects/featured/spotlight-1.svg" width="178" alt="Interview Scoring — 1–5 Rubric &amp; Quotes | React • MongoDB" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents"><img src="./assets/projects/featured/spotlight-2.svg" width="178" alt="Awesome AI Agents — Local Ollama Catalog | Python • 10k Branch" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/hallucination-detection-engine"><img src="./assets/projects/featured/spotlight-3.svg" width="178" alt="Hallucination Engine — Claim Groundedness | Python • AI Safety" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/openagent-studio"><img src="./assets/projects/featured/openagent-studio.svg" width="366" alt="OpenAgent Studio — Visual AI workflow automation platform with Bring-Your-Own-Key (BYOK), human-in-the-loop approval checkpoints, PostgreSQL + worker execution, and self-hostable SaaS + legacy modes. | Node.js, PostgreSQL, Docker, BYOK AI" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents"><img src="./assets/projects/featured/awesome-ai-agents.svg" width="366" alt="Awesome AI Agents (10,000 Projects) — Open-source collection of 10,000 Python AI agent variants, LLM applications, and automation utilities — built to explore, learn, and run AI locally with Ollama and a searchable catalog. | Python, Ollama, 10,000 Projects" /></a>
+</p>
+
+<p align="center">
+  <b>Awesome AI Agents</b> &nbsp; <a href="https://github.com/RayeesYousufGenAi/awesome-ai-agents"><img src="https://img.shields.io/github/forks/RayeesYousufGenAi/awesome-ai-agents?style=flat-square&amp;color=6366F1" alt="Awesome AI Agents (10,000 Projects) Forks" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/multi-platform-job-apply-bot"><img src="./assets/projects/featured/multi-platform-job-apply-bot.svg" width="366" alt="Multi-Platform Job Apply Bot — Automated multi-platform job application bot for LinkedIn, Indeed, Naukri, Glassdoor, and Foundit. Features smart Q&amp;A engine, resume auto-upload, and human-like interaction. | Python, Selenium, AI Agent" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/REIGN-Atelier-theme"><img src="./assets/projects/featured/reign-atelier-theme.svg" width="366" alt="REIGN Atelier Shopify Theme — Premium luxury Shopify OS 2.0 theme engineered completely from scratch for high-end fashion, jewelry &amp; lifestyle brands with bespoke interactive section architecture. | Shopify OS 2.0, Liquid, Vanilla JS, Performance 95+" /></a>
+</p>
+
+<p align="center">
+  <b>Multi-Platform Job Apply Bot</b> &nbsp; <a href="https://github.com/RayeesYousufGenAi/multi-platform-job-apply-bot"><img src="https://img.shields.io/github/stars/RayeesYousufGenAi/multi-platform-job-apply-bot?style=flat-square&amp;color=38BDF8" alt="Multi-Platform Job Apply Bot Stars" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RayeesYousufGenAi/linkedin-ai-auto-applier"><img src="./assets/projects/featured/linkedin-ai-auto-applier.svg" width="366" alt="LinkedIn AI Auto Applier — Automate LinkedIn Easy Apply job applications with AI-powered smart answers, resume customization, and a built-in analytics dashboard. | Python, OpenAI" /></a>
+  &nbsp;
+  <a href="https://github.com/RayeesYousufGenAi/n8n-automation-portfolio"><img src="./assets/projects/featured/n8n-automation-portfolio.svg" width="366" alt="n8n Automation Portfolio — A comprehensive collection of 200+ specialized n8n automation workflows, AI agent orchestration blueprints, CRM sync engines, and multi-model LLM integrations. | n8n, Python, 200+ Workflows" /></a>
+</p>
+
+<p align="center">
+  <b>LinkedIn AI Auto Applier</b> &nbsp; <a href="https://github.com/RayeesYousufGenAi/linkedin-ai-auto-applier"><img src="https://img.shields.io/github/stars/RayeesYousufGenAi/linkedin-ai-auto-applier?style=flat-square&amp;color=38BDF8" alt="LinkedIn AI Auto Applier Stars" /></a>
+</p>
+
+<details>
+<summary>Original animated spotlight, full repository descriptions &amp; badges (text version)</summary>
+
 <div align="center">
   <img src="./assets/animations/featured-showcase.svg" width="100%" alt="Animated Featured Projects Showcase" />
 </div>
@@ -278,6 +323,8 @@ mission: "Transforming complex business operations into high-velocity, automated
     </td>
   </tr>
 </table>
+
+</details>
 
 #### 🧪 AI Evaluation, Safety & Benchmarking Repositories
 
