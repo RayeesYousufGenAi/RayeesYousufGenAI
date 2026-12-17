@@ -318,7 +318,7 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 ### 🛠️ `// TECH MATRIX & ARSENAL`
 
-<!-- Consistent icon sizing and presentation; all existing skill descriptions retained. -->
+<!-- Self-hosted branded technology cards; full skill inventory preserved below. -->
 
 <div align="center">
   <table width="100%">
@@ -333,10 +333,43 @@ mission: "Transforming complex business operations into high-velocity, automated
   </table>
 </div>
 
+<p align="center">
+  <img src="./assets/icons/tech-matrix/generative-ai.svg" width="366" alt="Generative AI &amp; Agentic Systems: Python, FastAPI, PyTorch, TensorFlow, Ollama, LangChain, CrewAI, MCP, n8n, Zapier, Make, Selenium" />
+  &nbsp;
+  <img src="./assets/icons/tech-matrix/ai-development.svg" width="366" alt="AI Development Tools: ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity, Antigravity, Cursor, Windsurf, VS Code, Claude Code, OpenAI Codex" />
+</p>
+
+<p align="center">
+  <img src="./assets/icons/tech-matrix/frontend.svg" width="366" alt="Frontend &amp; Interactive Web: Next.js, React, Vite, TypeScript, Tailwind CSS, Three.js, Redux, Bootstrap, GSAP, Framer Motion, Leaflet" />
+  &nbsp;
+  <img src="./assets/icons/tech-matrix/ecommerce.svg" width="366" alt="Shopify &amp; Ecommerce: Shopify, JavaScript, TypeScript, HTML5, CSS3, WordPress, WooCommerce, Stripe, PayPal, Razorpay, Google Analytics, Cloudflare" />
+</p>
+
+<p align="center">
+  <img src="./assets/icons/tech-matrix/backend.svg" width="366" alt="Backend &amp; API Systems: Node.js, Express, FastAPI, Postman, Playwright, GraphQL" />
+  &nbsp;
+  <img src="./assets/icons/tech-matrix/database.svg" width="366" alt="Database &amp; Infrastructure: PostgreSQL, MySQL, Supabase, MongoDB, Prisma, Redis" />
+</p>
+
+<p align="center">
+  <img src="./assets/icons/tech-matrix/devops.svg" width="366" alt="DevOps &amp; Cloud: Docker, Linux, Git, GitHub, GitHub Actions, Vercel, Netlify, Render" />
+  &nbsp;
+  <img src="./assets/icons/tech-matrix/operations.svg" width="366" alt="Project &amp; Business Operations: Jira, ClickUp, Linear, Asana, Notion, Slack, Monday.com, Trello, Confluence" />
+</p>
+
+<p align="center">
+  <img src="./assets/icons/tech-matrix/analytics.svg" width="366" alt="Data &amp; Business Intelligence: Excel, Google Sheets, Power BI, Tableau" />
+  &nbsp;
+  <img src="./assets/icons/tech-matrix/support.svg" width="366" alt="HR &amp; Customer Support: Zendesk, Zoho, Intercom, Microsoft 365" />
+</p>
+
+<details>
+<summary><b>Full technology inventory &amp; skills</b></summary>
+
 <div align="center">
 
 #### 🧠 **Generative AI, Agents & Automation**
-<p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow&perline=4&theme=dark" alt="Python, FastAPI, PyTorch and TensorFlow" /></p>
+<p align="center"><b>Python • FastAPI • PyTorch • TensorFlow</b></p>
 <p align="center">
   <code>Autonomous AI Agents</code> • <code>Multi-Agent Systems</code> • <code>Model Context Protocol (MCP)</code> • <code>RAG Pipelines</code> • <code>Vector DBs (ChromaDB, Pinecone, pgvector)</code> • <code>Ollama</code> • <code>LangChain & CrewAI</code> • <code>Human-in-the-Loop Systems</code> • <code>OpenAI / Claude / Gemini / DeepSeek APIs</code> • <code>n8n / Zapier / Make</code> • <code>Browser Automation & Web Scraping</code> • <code>Google Sheets Automation</code> • <code>AI Chatbots</code> • <code>Workflow Orchestration</code>
 </p>
@@ -344,27 +377,12 @@ mission: "Transforming complex business operations into high-velocity, automated
 <br/>
 
 #### 🤖 **AI Development & Productivity Tools**
-<p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge" alt="DeepSeek" />
-  <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge" alt="Grok" />
-  <img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity" />
-  <img src="https://img.shields.io/badge/Google_Antigravity-0F172A?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Windsurf-09B6A2?style=for-the-badge" alt="Windsurf" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
-</p>
+<p align="center"><b>ChatGPT • Claude • Gemini • DeepSeek • Grok • Perplexity • Google Antigravity • Cursor • Windsurf • VS Code • Claude Code • OpenAI Codex</b></p>
 
 <br/>
 
 #### 🛍️ **Shopify, Ecommerce & Digital Marketing**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=shopify,js,ts,html,css,wordpress&perline=6&theme=dark" alt="Shopify, JavaScript, TypeScript, HTML, CSS and WordPress" />
-</p>
+<p align="center"><b>Shopify • JavaScript • TypeScript • HTML • CSS • WordPress</b></p>
 <p align="center">
   <code>Shopify OS 2.0</code> • <code>Liquid Templating</code> • <code>Shopify CLI</code> • <code>WordPress & WooCommerce</code> • <code>Wix & Etsy</code> • <code>Razorpay / Stripe / PayPal</code> • <code>Technical SEO & Website Audits</code> • <code>CRO</code> • <code>GA4 / Search Console / GTM</code> • <code>Google Merchant Center & Business Profile</code> • <code>Google Ads & Meta Ads</code> • <code>Cloudflare / Hostinger / GoDaddy / Namecheap</code>
 </p>
@@ -372,9 +390,7 @@ mission: "Transforming complex business operations into high-velocity, automated
 <br/>
 
 #### 💻 **Frontend, 3D & Mobile-First Web**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,vite,ts,tailwind,threejs,redux,bootstrap&perline=8&theme=dark" alt="Next.js, React, Vite, TypeScript, Tailwind, Three.js, Redux and Bootstrap" />
-</p>
+<p align="center"><b>Next.js • React • Vite • TypeScript • Tailwind CSS • Three.js • Redux • Bootstrap</b></p>
 <p align="center">
   <code>Next.js 14/15 App Router</code> • <code>React & Vite</code> • <code>TypeScript</code> • <code>TailwindCSS & Bootstrap</code> • <code>Three.js / WebGL</code> • <code>Framer Motion & GSAP</code> • <code>Leaflet</code> • <code>Markdown & RSS</code> • <code>Mobile PWA</code>
 </p>
@@ -382,9 +398,7 @@ mission: "Transforming complex business operations into high-velocity, automated
 <br/>
 
 #### ⚙️ **Backend, Database, Testing & Cloud Infrastructure**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,supabase,mongodb,prisma,docker,linux,git,github,githubactions,vercel,netlify,postman&perline=8&theme=dark" alt="Backend, databases, testing and cloud technologies arranged in two rows" />
-</p>
+<p align="center"><b>Node.js • Express • PostgreSQL • MySQL • Supabase • MongoDB • Prisma • Docker • Linux • Git • GitHub • GitHub Actions • Vercel • Netlify • Postman</b></p>
 <p align="center">
   <code>Node.js / Express.js / FastAPI</code> • <code>PostgreSQL / MySQL / MongoDB / Supabase / ChromaDB</code> • <code>Prisma ORM & Mongoose</code> • <code>JWT / bcrypt / Zod</code> • <code>REST & GraphQL APIs / Webhooks</code> • <code>Playwright & API Testing</code> • <code>Docker / Linux / GitHub Actions / CI/CD</code> • <code>Vercel / Netlify / Render</code> • <code>Debugging, Code Review, QA & UAT</code>
 </p>
@@ -399,15 +413,7 @@ mission: "Transforming complex business operations into high-velocity, automated
 <br/>
 
 #### 📋 **Business & Project Operations (5+ Years)**
-<p align="center">
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white" alt="ClickUp" />
-  <img src="https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white" alt="Linear" />
-  <img src="https://img.shields.io/badge/Asana-F06A6A?style=for-the-badge&logo=asana&logoColor=white" alt="Asana" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="Slack" />
-  <img src="https://img.shields.io/badge/Monday.com-FF3D57?style=for-the-badge&logo=monday&logoColor=white" alt="Monday.com" />
-</p>
+<p align="center"><b>Jira • ClickUp • Linear • Asana • Notion • Slack • Monday.com</b></p>
 <p align="center">
   <code>Agile & Scrum</code> • <code>Project Coordination & PMO Support</code> • <code>SaaS Operations & Service Delivery</code> • <code>SLA & KPI Management</code> • <code>Risk Management</code> • <code>Business Analysis & Process Improvement</code> • <code>Client Success & Vendor Management</code> • <code>Stakeholder Communication</code> • <code>Trello / Basecamp / Smartsheet / Wrike / Confluence</code>
 </p>
@@ -427,6 +433,9 @@ mission: "Transforming complex business operations into high-velocity, automated
 </p>
 
 </div>
+
+</details>
+
 
 <br/>
 
