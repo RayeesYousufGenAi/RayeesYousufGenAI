@@ -206,36 +206,6 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 ---
 
-### 💼 `// PROFESSIONAL EXPERIENCE & EDUCATION`
-
-- **Senior Software Engineer — Judge India Solutions Pvt. Ltd.** *(2026 | Remote | Workday / Sana AI Assignment)*
-  - Migrated courses, learning content, and records across enterprise learning environments.
-  - Maintained Excel trackers and validated data completeness, duplicates, and mismatches.
-  - Built Sana Learn demo organization profiles and configured subdomains using GitHub.
-  - Managed Linear tasks, Slack updates, blockers, and repeatable migration SOPs.
-- **Project Coordinator — Growth99** *(May 2025 – September 2026)*
-  - Coordinated service delivery for 500+ client accounts across development, SEO, content, design, QA, paid media, and infrastructure.
-  - Managed Jira and CRM tasks, SLAs, escalations, stakeholder updates, and delivery priorities.
-  - Supported executive calendars, inboxes, vendor coordination, and reporting automation using ChatGPT, Claude, and n8n.
-- **Operations Support — K2Logix Pvt. Ltd.** *(March 2021 – April 2025)*
-  - Handled 40+ daily support tickets, tracked SLA compliance, and coordinated technical escalations.
-  - Managed Shopify and WordPress operations, inventory, orders, refunds, store testing, and payment gateway configuration.
-  - Supported DNS, hosting, business email, Google Workspace onboarding, analytics, SEO, client reporting, and SOPs.
-  - Provided executive assistance, scheduling, correspondence, and follow-up tracking.
-
-**Education:**
-- **Bachelor of Arts** — Cluster University of Srinagar *(2017–2020)*
-- **Diploma in Web Development** — STP Computer Education *(2019–2020)*
-- **Diploma in Computer Applications** — STP Computer Education *(2018–2019)*
-
-<br/>
-
----
-
-<div align="center">
-  <img src="./assets/animations/neon-divider.svg" width="100%" alt="Neon Section Divider" />
-</div>
-
 ### 🚀 `// FEATURED REPOSITORIES & ECOSYSTEMS`
 
 <div align="center">
@@ -348,6 +318,8 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 ### 🛠️ `// TECH MATRIX & ARSENAL`
 
+<!-- Consistent icon sizing and presentation; all existing skill descriptions retained. -->
+
 <div align="center">
   <table width="100%">
     <tr>
@@ -364,9 +336,7 @@ mission: "Transforming complex business operations into high-velocity, automated
 <div align="center">
 
 #### 🧠 **Generative AI, Agents & Automation**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow&theme=dark" alt="AI Stack Icons" />
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,tensorflow&perline=4&theme=dark" alt="Python, FastAPI, PyTorch and TensorFlow" /></p>
 <p align="center">
   <code>Autonomous AI Agents</code> • <code>Multi-Agent Systems</code> • <code>Model Context Protocol (MCP)</code> • <code>RAG Pipelines</code> • <code>Vector DBs (ChromaDB, Pinecone, pgvector)</code> • <code>Ollama</code> • <code>LangChain & CrewAI</code> • <code>Human-in-the-Loop Systems</code> • <code>OpenAI / Claude / Gemini / DeepSeek APIs</code> • <code>n8n / Zapier / Make</code> • <code>Browser Automation & Web Scraping</code> • <code>Google Sheets Automation</code> • <code>AI Chatbots</code> • <code>Workflow Orchestration</code>
 </p>
@@ -393,7 +363,7 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 #### 🛍️ **Shopify, Ecommerce & Digital Marketing**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=shopify,js,ts,html,css,wordpress&theme=dark" alt="Ecommerce Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=shopify,js,ts,html,css,wordpress&perline=6&theme=dark" alt="Shopify, JavaScript, TypeScript, HTML, CSS and WordPress" />
 </p>
 <p align="center">
   <code>Shopify OS 2.0</code> • <code>Liquid Templating</code> • <code>Shopify CLI</code> • <code>WordPress & WooCommerce</code> • <code>Wix & Etsy</code> • <code>Razorpay / Stripe / PayPal</code> • <code>Technical SEO & Website Audits</code> • <code>CRO</code> • <code>GA4 / Search Console / GTM</code> • <code>Google Merchant Center & Business Profile</code> • <code>Google Ads & Meta Ads</code> • <code>Cloudflare / Hostinger / GoDaddy / Namecheap</code>
@@ -403,7 +373,7 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 #### 💻 **Frontend, 3D & Mobile-First Web**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,vite,ts,tailwind,threejs,redux,bootstrap&theme=dark" alt="Frontend Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,vite,ts,tailwind,threejs,redux,bootstrap&perline=8&theme=dark" alt="Next.js, React, Vite, TypeScript, Tailwind, Three.js, Redux and Bootstrap" />
 </p>
 <p align="center">
   <code>Next.js 14/15 App Router</code> • <code>React & Vite</code> • <code>TypeScript</code> • <code>TailwindCSS & Bootstrap</code> • <code>Three.js / WebGL</code> • <code>Framer Motion & GSAP</code> • <code>Leaflet</code> • <code>Markdown & RSS</code> • <code>Mobile PWA</code>
@@ -413,7 +383,7 @@ mission: "Transforming complex business operations into high-velocity, automated
 
 #### ⚙️ **Backend, Database, Testing & Cloud Infrastructure**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,supabase,mongodb,prisma,docker,linux,git,github,githubactions,vercel,netlify,postman&theme=dark" alt="Backend Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,supabase,mongodb,prisma,docker,linux,git,github,githubactions,vercel,netlify,postman&perline=8&theme=dark" alt="Backend, databases, testing and cloud technologies arranged in two rows" />
 </p>
 <p align="center">
   <code>Node.js / Express.js / FastAPI</code> • <code>PostgreSQL / MySQL / MongoDB / Supabase / ChromaDB</code> • <code>Prisma ORM & Mongoose</code> • <code>JWT / bcrypt / Zod</code> • <code>REST & GraphQL APIs / Webhooks</code> • <code>Playwright & API Testing</code> • <code>Docker / Linux / GitHub Actions / CI/CD</code> • <code>Vercel / Netlify / Render</code> • <code>Debugging, Code Review, QA & UAT</code>
